@@ -1,0 +1,69 @@
+PROJECT NAME: AI-Career_Navigator
+TAGLINE: An AI-powered resume analyzer and personalized career roadmap generator.
+
+==================================================
+APPLICATION FLOW (PAGES)
+==================================================
+1. Home Page: Project overview, how it works, and "Get Started" button.
+2. Registration Page: New user sign-up and email verification.
+3. Login Page: User authentication and redirect to Dashboard.
+4. Dashboard: Saved roadmaps, progress tracker, and "Start New Analysis" button.
+5. Resume Upload & Role Selection: Upload resume, select target role/timeline, and analyze.
+6. Current Skill Analysis: View and edit skills extracted from the resume.
+7. Skill Gap Analysis: Compare current skills vs. required skills with a readiness score.
+8. Learning Roadmap: Week-by-week study plan, free resources, projects, and PDF export.
+
+==================================================
+DETAILED FEATURES BY MODULE
+==================================================
+
+1. Landing & Onboarding Module
+> Home Page:
+  - Display project name, tagline, and 3-step visual guide.
+  - "Get Started" button redirecting to Registration/Login.
+> Registration Page:
+  - Enter full name, email address, password, and confirm password.
+  - Validate inputs and check password strength.
+  - Send email verification link or OTP to activate account.
+> Login Page:
+  - Enter registered email and password.
+  - Secure password storage using hashing (bcrypt) and JWT session tokens.
+  - "Forgot Password" reset option.
+  - Redirect to Dashboard upon successful login.
+
+2. User Dashboard
+> Saved Roadmaps History: View past resume analyses and target roles.
+> Progress Tracker: Visual progress bar showing completed weeks and topics.
+> Quick Action: "New Resume Analysis" button.
+
+3. Resume Upload & Role Selection
+> File Upload: Drag-and-drop support for PDF and DOCX files.
+> Target Role Selector: Searchable dropdown of tech roles + option to paste a custom Job Description (JD).
+> Customization Filters: Select current level (Student/Fresher, Junior) and target duration (4, 8, or 12 weeks).
+
+4. AI Skill Extraction & Gap Analysis Engine
+> Current Skill Extraction: Automatically parse resume text to list technical tools, languages, frameworks, and soft skills.
+> Manual Skill Editor: Add missing skills or remove false detections before running gap analysis.
+> Skill Gap Comparison:
+  - Matched Skills (already present on resume)
+  - Missing Core Skills (must-haves for the target role)
+  - Bonus Skills (nice-to-have skills to stand out)
+> Role Readiness Score: Percentage match score based on skill overlap.
+
+5. Personalized Learning Roadmap Generator
+> Week-by-Week Plan: Break missing skills into structured weekly milestones.
+> What & How to Learn: Sub-topics and practical study steps for each skill.
+> Curated Free Resources: Direct links to free documentation, tutorials, and practice platforms.
+> Hands-On Project Suggestions: Mini-projects and capstone project ideas with feature checklists.
+> Interactive Checklists: Checkboxes next to topics to mark completion and update dashboard progress.
+
+6. Export & Career Extras
+> PDF Export: One-click download of the skill gap report and weekly roadmap.
+> Resume Improvement Tips: AI suggestions on how to add newly learned skills and projects to the resume.
+
+==================================================
+SUGGESTED BUILD PHASES
+==================================================
+Phase 1: Auth (Register, Login, Email Verification), Dashboard UI, and PDF text extraction.
+Phase 2: AI API integration for skill extraction, gap comparison, and roadmap generation.
+Phase 3: Interactive progress checkboxes, manual skill editing, and PDF download.

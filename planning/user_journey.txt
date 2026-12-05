@@ -1,0 +1,17 @@
+USER JOURNEY
+
+1. User visits Home Page.
+2. User clicks Get Started.
+3. User registers an account.
+4. User verifies their email.
+5. User logs in.
+6. User reaches Dashboard.
+7. User starts a new resume analysis.
+8. User uploads their resume.
+9. User selects a target career role.
+10. System extracts current skills.
+11. User reviews and edits extracted skills.
+12. System performs skill-gap analysis.
+13. System generates a learning roadmap.
+14. User tracks learning progress.
+15. User exports the roadmap as PDF.

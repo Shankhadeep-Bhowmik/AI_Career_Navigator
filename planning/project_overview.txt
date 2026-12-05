@@ -1,0 +1,21 @@
+Project Name: AI Career Navigator
+
+Project Type: AI-powered Full-Stack Web Application
+
+Target Users:
+College Students, Fresh Graduates and Job Seekers
+
+Target Roles:
+1. SDE
+2. AI / ML
+3. DevOps
+4. Data Science
+5. Full-Stack Developer
+
+Main Features:
+1. Resume Upload
+2. Target Role Selection
+3. Current Skills Analysis
+4. Required Skills Analysis
+5. Skill Gap Analysis
+6. Week-by-Week Learning Roadmap

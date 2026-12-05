@@ -1,0 +1,33 @@
+APPLICATION DATA
+
+1. USER ACCOUNT
+- Full Name
+- Email
+- Password (securely hashed)
+- Email Verification Status
+
+2. RESUME
+- Resume File
+- Extracted Resume Text
+- Extracted Skills
+
+3. CAREER ANALYSIS
+- Selected Target Role
+- Current Experience Level
+- Target Duration
+- Matched Skills
+- Missing Core Skills
+- Bonus Skills
+- Readiness Score
+
+4. LEARNING ROADMAP
+- Weekly Learning Goals
+- Topics to Learn
+- Free Learning Resources
+- Mini Projects
+- Completed Topics
+
+5. USER PROGRESS
+- Completed Weeks
+- Completed Topics
+- Roadmap Creation Date
