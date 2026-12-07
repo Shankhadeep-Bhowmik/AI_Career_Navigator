@@ -1,0 +1,34 @@
+.navbar{
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(2, 11, 60);
+}
+
+.nav_heading{
+  /* This is a nav heading near logo represents the main navigation title */
+  font-family: 'Poppins', sans-serif;
+}
+
+.buttons{
+  display: flex;
+  gap: 16px;
+  margin-right: 10px;
+}
+.button{
+  padding: 3px 10px;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: rgb(245, 240, 240);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.button:hover{
+  background-color: rgba(49, 7, 217, 0.726);
+  color: rgb(255, 255, 255);
+}
+.signupBtn:hover{
+  background-color: rgb(241, 116, 7);
+  color: rgb(255, 255, 255);
+}
