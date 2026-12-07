@@ -1,9 +1,12 @@
-.navbar{
-  display:flex;
+ .navbar {
+  display: flex;
   justify-content: space-between;
   align-items: center;
+  width: 100%;
+  box-sizing: border-box;
   background-color: rgb(2, 11, 60);
 }
+
 
 .nav_heading{
   /* This is a nav heading near logo represents the main navigation title */
