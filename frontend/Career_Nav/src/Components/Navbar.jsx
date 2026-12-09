@@ -6,7 +6,7 @@ const Navbar = () => {
   return (
     <>
       <nav className="navbar relative">
-        <div className="navbar-brand flex p-3 items-center gap-1">
+        <div className="navbar-brand flex p-3 items-center gap-2">
           <img
             src={logoImg}
             alt="Logo Image"
