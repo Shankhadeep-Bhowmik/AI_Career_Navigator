@@ -1,0 +1,41 @@
+.hero{
+  height: calc(100vh - 59.48px);
+  background-color: rgb(2, 2, 60);
+  display: flex;
+  justify-content: space-between;
+  /* background-image: url("../assets/Home.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  align-items: center; */
+}
+
+.headings{
+  color: rgba(207, 200, 200, 0.81);
+  width:50%;
+  /* border: 1px solid; */
+  margin-left: 20px;
+  height: 100%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  /* text-align: center; */
+  justify-content: center;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  /* align-items: center; */
+}
+.getStartedBtn{
+  background-color: hsl(129, 98%, 49%);
+  color: hsl(0, 0%, 11%);
+  border: none;
+  cursor: pointer;
+  width: 150px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: background-color 0.3s ease;
+}
+.getStartedBtn:hover{
+  background-color: hsl(134, 95%, 38%);
+}
+
