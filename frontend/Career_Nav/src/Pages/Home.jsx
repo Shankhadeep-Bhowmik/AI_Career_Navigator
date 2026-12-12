@@ -6,7 +6,7 @@ import Features from "../Components/Features.jsx";
 import Footer from "../Components/Footer.jsx";
 const Home = () => {
   return (
-    <div id='home'>
+    <div style={{backgroundColor:'rgb(2, 2, 60)'}}>
       <Navbar/>
       <Hero/>
       <HowItWorks/>
