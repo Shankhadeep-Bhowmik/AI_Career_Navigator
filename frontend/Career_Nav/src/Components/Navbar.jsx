@@ -12,15 +12,15 @@ const Navbar = () => {
             alt="Logo Image"
             className="h-6 w-auto object-contain rounded-4xl md:h-10"
           />
-          <span className="text-2xl font-bold text-blue-600 nav_heading md:text-4xl whitespace-nowrap">
+          <span className="text-2xl font-bold text-blue-500 nav_heading md:text-4xl whitespace-nowrap">
             NaviAI
           </span>
         </div>
         {/* Desktop buttons (Hidden on small screen , flex on medium + screens) */}
         <div className="hidden md:flex items-center gap-4 mr-3">
-          <a className="button whitespace-nowrap" href="#home">Home</a>
-          <a className="button whitespace-nowrap" href="#features">Features</a>
+          {/* <a className="button whitespace-nowrap" href="#hero">Home</a> */}
           <a className="button whitespace-nowrap" href="#how-it-works">How It Works</a>
+          <a className="button whitespace-nowrap" href="#features">Features</a>
           <button className="button signupBtn bg-amber-500 whitespace-nowrap">
             Sign Up/Sign In
           </button>
@@ -67,9 +67,9 @@ const Navbar = () => {
         {isOpen && (
           <div className="md:hidden absolute top-full right-0 w-60 bg-[#364ed5] flex flex-col items-start px-6 py-4 gap-3 shadow-lg border-t border-blue-900/50 z-50">
             <div className="md:hidden absolute top-full left-0 w-full bg-[#321d86] flex flex-col items-start px-6 py-4 gap-3 shadow-lg border-t border-blue-900/50 z-50">
-              <a className="button w-full text-left" onClick={()=>setIsOpen(false)} href="#home">Home</a>
-              <a className="button w-full text-left" onClick={()=>setIsOpen(false)} href="#features">Features</a>
+              {/* <a className="button w-full text-left" onClick={()=>setIsOpen(false)} href="#hero">Home</a> */}
               <a className="button w-full text-left" onClick={()=>setIsOpen(false)} href="#how-it-works">How It Work</a>
+              <a className="button w-full text-left" onClick={()=>setIsOpen(false)} href="#features">Features</a>
               <button className="button signupBtn bg-amber-500 w-full text-center mt-1" onClick={()=>setIsOpen(false)}>
                 Sign Up/Sign In
               </button>
