@@ -3,7 +3,7 @@ import "./Hero.css";
 import HeroImg from "../assets/Home.png";
 const Hero = () => {
   return (
-    <div className="hero bg-blue-950 ">
+    <div className="hero bg-blue-950 " id="hero">
       <div className="headings ">
         <p className="text-5xl font-bold mb-[25px] md:text-5xl">
           Your Career Journey,
