@@ -18,9 +18,9 @@ const Navbar = () => {
         </div>
         {/* Desktop buttons (Hidden on small screen , flex on medium + screens) */}
         <div className="hidden md:flex items-center gap-4 mr-3">
-          <button className="button whitespace-nowrap">Home</button>
-          <button className="button whitespace-nowrap">Features</button>
-          <button className="button whitespace-nowrap">How It Works</button>
+          <a className="button whitespace-nowrap" href="#home">Home</a>
+          <a className="button whitespace-nowrap" href="#features">Features</a>
+          <a className="button whitespace-nowrap" href="#how-it-works">How It Works</a>
           <button className="button signupBtn bg-amber-500 whitespace-nowrap">
             Sign Up/Sign In
           </button>
@@ -67,9 +67,9 @@ const Navbar = () => {
         {isOpen && (
           <div className="md:hidden absolute top-full right-0 w-60 bg-[#364ed5] flex flex-col items-start px-6 py-4 gap-3 shadow-lg border-t border-blue-900/50 z-50">
             <div className="md:hidden absolute top-full left-0 w-full bg-[#321d86] flex flex-col items-start px-6 py-4 gap-3 shadow-lg border-t border-blue-900/50 z-50">
-              <button className="button w-full text-left" onClick={()=>setIsOpen(false)}>Home</button>
-              <button className="button w-full text-left" onClick={()=>setIsOpen(false)}>Features</button>
-              <button className="button w-full text-left" onClick={()=>setIsOpen(false)}>How It Works</button>
+              <a className="button w-full text-left" onClick={()=>setIsOpen(false)} href="#home">Home</a>
+              <a className="button w-full text-left" onClick={()=>setIsOpen(false)} href="#features">Features</a>
+              <a className="button w-full text-left" onClick={()=>setIsOpen(false)} href="#how-it-works">How It Work</a>
               <button className="button signupBtn bg-amber-500 w-full text-center mt-1" onClick={()=>setIsOpen(false)}>
                 Sign Up/Sign In
               </button>
