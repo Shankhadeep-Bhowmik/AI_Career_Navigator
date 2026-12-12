@@ -24,7 +24,7 @@
   font-size: 1.7rem;
 }
 .card:hover{
-  background-color: rgba(7, 7, 145, 0.905);
+  background-color: hsla(240, 96%, 47%, 0.87);
   transform: translateY(-10px);
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.367);
 }
