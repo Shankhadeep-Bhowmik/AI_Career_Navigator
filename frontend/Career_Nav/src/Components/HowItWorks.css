@@ -1,0 +1,101 @@
+.howItWorksContainer{
+  background-color: rgb(2, 2, 60);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 35px;
+}
+
+.topHeadings h2{
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.topHeadings p{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.card{
+  background-color: rgba(7, 7, 145, 0.905);
+  padding: 20px;
+  width: 30%;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card p{
+  font-size: 1.7rem;
+}
+.card:hover{
+  background-color: rgba(7, 7, 145, 0.905);
+  transform: translateY(-10px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.367);
+}
+@media screen and (max-width: 1024px){
+  .howItWorksContainer {
+    height: auto;
+    min-height: 100vh;
+    padding: 40px 20px;
+    gap: 24px;
+  }
+  .topHeadings h2 {
+    font-size: 2.1rem;
+  }
+
+  .topHeadings p {
+    font-size: 1.15rem;
+  }
+  .cards {
+    width: 100%;
+    max-width: 960px;
+    padding: 15px;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .card {
+    width: calc(50% - 16px);
+    min-width: 260px;
+  }
+} 
+@media screen and (max-width: 768p){
+    .howItWorksContainer {
+    padding: 36px 16px;
+    gap: 20px;
+  }
+
+  .topHeadings h2 {
+    font-size: 1.85rem;
+  }
+
+  .topHeadings p {
+    font-size: 1.05rem;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    gap: 18px;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 420px;
+  }
+}
+@media screen and (max-width: 480px) {
+  .howItWorksContainer {
+    padding: 28px 12px;
+  }
+
+  .topHeadings h2 {
+    font-size: 1.6rem;
+  }
+
+  .topHeadings p {
+    font-size: 0.95rem;
+  }
+
+  .card {
+    padding: 16px;
+    gap: 12px;
+  }
+}
