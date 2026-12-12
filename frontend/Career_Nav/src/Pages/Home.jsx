@@ -6,7 +6,7 @@ import Features from "../Components/Features.jsx";
 import Footer from "../Components/Footer.jsx";
 const Home = () => {
   return (
-    <div>
+    <div id='home'>
       <Navbar/>
       <Hero/>
       <HowItWorks/>
