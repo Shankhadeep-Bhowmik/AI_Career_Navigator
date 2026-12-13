@@ -21,7 +21,7 @@
   transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
 }
 .card p{
-  font-size: 1.7rem;
+  font-size: 1.3rem;
 }
 .card:hover{
   background-color: hsla(240, 96%, 47%, 0.87);
