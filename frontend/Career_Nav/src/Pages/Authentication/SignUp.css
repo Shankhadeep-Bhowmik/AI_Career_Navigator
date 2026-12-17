@@ -1,0 +1,151 @@
+.container{
+  background-image: url("../../assets/signup.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  min-width: 100vw;
+}
+.form{
+  background-color: rgba(255, 255, 255, 0.281);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  width: 100%;
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  font-weight: 700;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+label{
+  color: rgba(24, 23, 23, 0.777);
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+input{
+  border: 1px solid #e1dddddb;
+  padding: 5px 10px;
+  font-size: 1.2rem;
+  border-radius: 5px;
+  color: hsla(0, 2%, 12%, 0.805);
+}
+input:focus{
+  outline:none;
+  border: 1px solid hsla(198, 86%, 54%, 0.825)
+}
+.buttonField{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.signupBtn{
+  /* border: 1px solid hsla(90, 100%, 50%, 0.771); */
+  padding: 7px 10px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  border-radius: 5px;
+  width: 100%;
+  background-color: hsla(205, 97%, 47%, 0.825);
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.signupBtn:hover{
+  background-color: hsl(203, 91%, 43%)
+}
+.statement{
+  font-size: 1.1rem;
+  color: hsla(0, 1%, 13%, 0.801);
+}
+.divider{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.leftDiv, .rightDiv{
+  background-color: hsla(0, 4%, 87%, 0.839);
+  height: 2px;
+  flex:1;
+}
+.divider p{
+  margin: 0;
+  font-size: 14px;
+}
+
+.googleBtn{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.googleBtn button{
+  /* border: 1px solid hsla(26, 96%, 47%, 0.857); */
+  padding: 7px 10px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  border-radius: 5px;
+  width: 100%;
+  background-color: hsla(23, 98%, 50%, 0.906);
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.googleBtn button:hover{
+  background-color: hsl(23, 94%, 43%);
+}
+
+/* Tablet (up to 768px) */
+@media (max-width: 768px) {
+  .container {
+    min-height: 100dvh;
+    height: auto;
+    padding: 20px;
+  }
+
+  .form {
+    max-width: 420px;
+    padding: 20px;
+  }
+}
+
+/* Mobile (up to 480px) */
+@media (max-width: 480px) {
+  .container {
+    min-height: 100dvh;
+    height: auto;
+    padding: 14px;
+  }
+
+  .form {
+    max-width: 100%;
+    padding: 16px 14px;
+    gap: 12px;
+  }
+
+  label {
+    font-size: 1rem;
+  }
+
+  input {
+    font-size: 16px; /* Prevents mobile browser auto-zoom on focus */
+    padding: 8px 10px;
+  }
+
+  .passwordInput {
+    padding-right: 40px;
+  }
+
+  .signupBtn,
+  .googleBtn button {
+    font-size: 1.1rem;
+    padding: 9px 12px;
+  }
+
+  .statement {
+    font-size: 0.95rem;
+  }
+}
