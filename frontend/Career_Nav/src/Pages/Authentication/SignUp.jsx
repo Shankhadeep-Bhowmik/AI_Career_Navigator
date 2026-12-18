@@ -1,9 +1,10 @@
 import { useState } from "react";
-import { useForm, Watch } from "react-hook-form";
+import { useForm} from "react-hook-form";
 import { Link, useNavigate} from "react-router-dom";
 import "./SignUp.css";
 import {signInWithPopup} from "firebase/auth";
 import {auth, googleProvider} from "../../firebase";
+
 
 const SignUp = () => {
   const [showPassword, setShowPassword] = useState(false);
@@ -30,7 +31,10 @@ const SignUp = () => {
               <path d="M6.75 12c0-.619.107-1.213.304-1.764l-3.1-3.1a11.25 11.25 0 0 0-2.63 4.31c-.12.362-.12.752 0 1.114 1.489 4.467 5.704 7.69 10.675 7.69 1.5 0 2.933-.294 4.242-.827l-2.477-2.477A5.25 5.25 0 0 1 6.75 12Z" />
               </svg>
 
-  const onSubmit = (data) => console.log(data);
+  const onSubmit = (data) => {
+    console.log(data);
+    navigate("/signin");
+  }
 
   const handleGoogleSignUp = async() => {
     setAuthError("");
@@ -46,6 +50,7 @@ const SignUp = () => {
   return (
     <div className="container p-[20px] flex justify-center items-center">
     <form onSubmit={handleSubmit(onSubmit)} className="form p-[15px] rounded-[7px]">
+      <h1 className='text-center text-[2rem] text-gray-800 font-bold font-serif'>Sign Up</h1>
       <div className="emailField flex flex-col w-[100%]">
         <label htmlFor="email" className="email font-bold">Email</label>
         <input
@@ -140,7 +145,7 @@ const SignUp = () => {
       </div>
 
       <div className="buttonField">
-        <button type="submit" className="signupBtn">
+        <button type="submit" className="realSignupBtn">
           Sign up
         </button>
       </div>
