@@ -1,6 +1,6 @@
 import React from 'react'
+import LeftSideBar from './DashboardComponents/leftSideBar';
 import "./Dashboard.css";
-import LeftSideBar from "./DashboardComponents/LeftSideBar";
 const Dashboard = () => {
   return (
     <div className='dashboardContainer'>
