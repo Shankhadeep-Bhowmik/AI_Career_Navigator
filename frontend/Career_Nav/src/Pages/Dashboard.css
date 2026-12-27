@@ -1,0 +1,15 @@
+.mainContainer {
+  display: flex;
+  min-height: 100vh;
+}
+
+.leftSide {
+  z-index: 400;
+  flex-shrink: 0;
+}
+
+.rightSide {
+  flex: 1;
+  min-width: 0;
+}
+
