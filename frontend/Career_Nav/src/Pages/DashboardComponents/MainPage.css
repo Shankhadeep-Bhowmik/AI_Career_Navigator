@@ -1,0 +1,234 @@
+/* .mainComponent{
+  background-color: hsla(0, 11%, 95%, 0.89);
+  min-height: 100vh;
+  width: auto;
+  padding: 20px 20px;
+}
+.welcome-section{
+  background-color: hsla(212, 79%, 50%, 0.356);
+  padding: 10px;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 10px;
+}
+
+.message{
+  font-size: 2.3rem;
+  color: rgba(12, 97, 223, 0.884);
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+} */
+
+
+
+/* MAIN DASHBOARD */
+.mainComponent {
+  background-color: hsla(0, 11%, 95%, 0.89);
+  max-height: 100vh;
+  width: 100%;
+  padding: 25px;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  overflow-y: scroll;
+}
+
+/* WELCOME SECTION */
+.welcome-section {
+  background-color: hsla(212, 79%, 50%, 0.356);
+  padding: 25px;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 12px;
+  min-height: 130px;
+  box-sizing: border-box;
+}
+
+.message {
+  font-size: 2.3rem;
+  color: rgba(12, 97, 223, 0.884);
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin: 0 0 10px;
+}
+
+/* CAREER READINESS AND ROADMAP */
+.element1 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.target,
+.roadmapProgress {
+  background-color: white;
+  min-height: 150px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.targetHeading,
+.roadmapHeading {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #173d86;
+  text-align: center;
+}
+
+.targetLogo,
+.roadmapLogo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: contain;
+}
+
+.targetPercentageValue,
+.roadmapValue {
+  font-size: 1.7rem;
+  font-weight: bold;
+  color: #1260ce;
+  margin: 0;
+}
+
+/* SKILLS SECTION */
+.element2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.skillCompleted,
+.skillImprove {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  min-height: 230px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.skillCompleted img,
+.skillImprove img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: contain;
+}
+
+.skillCompleteHeading,
+.skillImproveHeading {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #173d86;
+  text-align: center;
+}
+
+.skillList {
+  width: 100%;
+  max-height: 150px;
+  overflow-y: auto;
+  background-color: #f3f6fc;
+  border-radius: 8px;
+  padding: 10px 15px;
+  box-sizing: border-box;
+}
+
+.skillList ol {
+  margin: 0;
+  padding-left: 25px;
+}
+
+.skillList li {
+  padding: 5px 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .mainComponent {
+    padding: 20px;
+  }
+
+  .message {
+    font-size: 2rem;
+  }
+
+  .targetHeading,
+  .roadmapHeading {
+    font-size: 1.15rem;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .mainComponent {
+    padding: 15px;
+  }
+
+  .welcome-section {
+    padding: 18px;
+    min-height: auto;
+  }
+
+  .message {
+    font-size: 1.7rem;
+  }
+
+  .element1,
+  .element2 {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-top: 18px;
+  }
+
+  .target,
+  .roadmapProgress {
+    min-height: 130px;
+    padding: 15px;
+  }
+
+  .skillCompleted,
+  .skillImprove {
+    min-height: 200px;
+    padding: 18px;
+  }
+
+  .targetHeading,
+  .roadmapHeading {
+    font-size: 1.1rem;
+  }
+
+  .skillCompleteHeading,
+  .skillImproveHeading {
+    font-size: 1.1rem;
+  }
+}
+
+/* VERY SMALL MOBILE SCREENS */
+@media (max-width: 360px) {
+  .mainComponent {
+    padding: 10px;
+  }
+
+  .message {
+    font-size: 1.45rem;
+  }
+
+  .welcome-section {
+    padding: 14px;
+  }
+}
