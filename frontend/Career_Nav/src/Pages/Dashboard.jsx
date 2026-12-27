@@ -1,13 +1,16 @@
 import React from 'react'
-import LeftSideBar from './DashboardComponents/leftSideBar';
+import LeftNavBar from "./DashboardComponents/LeftNavBar"
 import "./Dashboard.css";
+import MainPage from "./DashboardComponents/MainPage"
 const Dashboard = () => {
   return (
-    <div className='dashboardContainer'>
-      <div className="leftColumn">
-        <LeftSideBar/>
+    <div className='mainContainer'>
+      <div className="leftSide">
+        <LeftNavBar/>
       </div>
-      <div className="rightColumn"></div>
+      <div className="rightSide">
+        <MainPage/>
+      </div>
     </div>
   )
 }
