@@ -1,0 +1,152 @@
+
+.progressContainer {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+.progressContent {
+  flex: 1;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 36px 28px;
+  box-sizing: border-box;
+}
+
+
+.progressHeading {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 6px 0;
+}
+
+.progressContent > p {
+  font-size: 0.95rem;
+  color: #64748b;
+  margin: 0 0 24px 0;
+}
+
+
+.overallProgress {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 22px 24px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+  margin-bottom: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.overallProgress h3:first-child {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+}
+
+.overallProgress h3:nth-child(2) {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #2563eb;
+  margin: 0;
+}
+
+
+.overallProgress .progressTrack {
+  width: 100%;
+}
+
+/* Default fill width for the 65% overall bar */
+.overallProgress .progressFill {
+  width: 65%;
+}
+
+
+.progressTrack {
+  width: 100%;
+  height: 12px;
+  background-color: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, #2563eb, #06b6d4);
+  border-radius: 999px;
+  transition: width 0.35s ease;
+}
+
+
+.skillProgress {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 24px;
+  height: 300px;
+  overflow-y: auto;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+}
+
+.skillProgress > h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 18px 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.skillItem {
+  padding: 14px 16px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.skillItem:last-child {
+  margin-bottom: 0;
+}
+
+.skillInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.skillInfo span:first-child {
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.skillInfo span:last-child {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+
+@media (max-width: 1024px) {
+  .progressContainer {
+    flex-direction: column;
+    padding-top: 60px; /* Clears the fixed 60px mobile-navbar */
+  }
+
+  .progressContent {
+    width: 100%;
+    padding: 20px 16px;
+  }
+
+  .overallProgress,
+  .skillProgress {
+    padding: 18px;
+  }
+}
