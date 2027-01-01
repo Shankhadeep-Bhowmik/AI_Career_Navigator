@@ -1,0 +1,149 @@
+/* Main 2-column layout placing LeftNavBar and Upload area side by side */
+.resumeContainer {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+/* Right-side content wrapper */
+.resumeBox {
+  flex: 1;
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 32px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+  height: fit-content;
+}
+
+.resumeTitle {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 6px 0;
+}
+
+.resumeSubtitle {
+  font-size: 0.92rem;
+  color: #64748b;
+  margin: 0 0 24px 0;
+}
+
+/* Drag-and-drop dashed box */
+.resumeUpload {
+  border: 2px dashed #93c5fd;
+  border-radius: 12px;
+  background-color: #eff6ff;
+  padding: 44px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.resumeUpload:hover {
+  background-color: #dbeafe;
+  border-color: #2563eb;
+}
+
+/* Highlighted look when actively dragging a file over the box */
+.resumeUpload.dragging {
+  background-color: #dbeafe;
+  border-color: #1d4ed8;
+  transform: scale(1.01);
+}
+
+/* Hides the ugly default browser file input */
+.hiddenInput {
+  display: none;
+}
+
+.uploadIcon {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+.promptMain {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 4px 0;
+}
+
+.promptSub {
+  font-size: 0.88rem;
+  color: #64748b;
+}
+
+.fileName {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1d4ed8;
+  margin: 0 0 4px 0;
+  word-break: break-word;
+}
+
+.fileSize {
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+.statusMsg {
+  margin-top: 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+/* Bottom button row */
+.resumeActions {
+  margin-top: 22px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.uploadBtn {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.uploadBtn:hover {
+  background-color: #1d4ed8;
+}
+
+.clearBtn {
+  padding: 11px 18px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #475569;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.clearBtn:hover {
+  background-color: #f1f5f9;
+}
+
+/* Responsive spacing for tablet & mobile (accounts for the 60px fixed mobile-navbar) */
+@media (max-width: 1024px) {
+  .resumeContainer {
+    flex-direction: column;
+    padding-top: 60px;
+  }
+
+  .resumeBox {
+    margin: 20px 16px;
+    padding: 22px;
+  }
+}
