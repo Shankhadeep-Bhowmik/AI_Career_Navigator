@@ -3,6 +3,7 @@ import "./MainPage.css";
 const MainPage = () => {
   return (
     <div className="mainComponent">
+      <div className="pageTitle text-[2rem] text-[#242222e3] font-bold mb-[15px]">Dashboard</div>
       <div className="welcome-section">
         <div className="messageSection">
           <p className="message font-bold">Welcome back Rahul!</p>
