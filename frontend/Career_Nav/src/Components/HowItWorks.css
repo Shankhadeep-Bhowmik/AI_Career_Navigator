@@ -55,7 +55,7 @@
     min-width: 260px;
   }
 } 
-@media screen and (max-width: 768p){
+@media screen and (max-width: 768px){
     .howItWorksContainer {
     padding: 36px 16px;
     gap: 20px;
