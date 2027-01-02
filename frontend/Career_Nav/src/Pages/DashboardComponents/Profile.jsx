@@ -6,8 +6,8 @@ const Profile = () => {
   const fileInputRef = useRef(null);
   const [profile, setProfile] = useState({
     photo: "https://placehold.net/avatar.png",
-    fullName: "Shankhadeep Bhowmik",
-    email: "shankhadeep123@gmail.com",
+    fullName: "",
+    email: "",
     location: "",
     gender: "",
   });
