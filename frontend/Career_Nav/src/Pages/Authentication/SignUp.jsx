@@ -51,6 +51,25 @@ const SignUp = () => {
     <div className="container p-[20px] flex justify-center items-center">
     <form onSubmit={handleSubmit(onSubmit)} className="form p-[15px] rounded-[7px]">
       <h1 className='text-center text-[2rem] text-gray-800 font-bold font-serif'>Sign Up</h1>
+      <div className="fullNameField flex flex-col w-[100%]">
+          <label htmlFor="fullName" className="font-bold">Full Name</label>
+          <input
+            type="text"
+            id="fullName"
+            placeholder="Ex: Rahul Sharma"
+            className="fullNameInput"
+            {...register("fullName", {
+              required: "Full name is required",
+              minLength: {
+                value: 2,
+                message: "Name must be at least 2 characters",
+              },
+            })}
+          />
+          {errors.fullName && (
+            <p className="text-red-500 font-bold">{errors.fullName.message}</p>
+          )}
+        </div>
       <div className="emailField flex flex-col w-[100%]">
         <label htmlFor="email" className="email font-bold">Email</label>
         <input
