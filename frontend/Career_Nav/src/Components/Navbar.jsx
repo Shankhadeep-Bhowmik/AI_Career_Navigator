@@ -1,8 +1,14 @@
 import { useState } from "react";
+import {useNavigate} from "react-router-dom"
 import logoImg from "../assets/AI_Career_Nav_LOGO.png";
 import "./Navbar.css";
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const navigate = useNavigate();
+  const handleAuthClick = () => {
+    setIsOpen(false);
+    navigate("/signup");
+  }
   return (
     <>
       <nav className="navbar relative">
@@ -21,7 +27,7 @@ const Navbar = () => {
           {/* <a className="button whitespace-nowrap" href="#hero">Home</a> */}
           <a className="button whitespace-nowrap" href="#how-it-works">How It Works</a>
           <a className="button whitespace-nowrap" href="#features">Features</a>
-          <button className="button signupBtn bg-amber-500 whitespace-nowrap">
+          <button className="button signupBtn bg-amber-500 whitespace-nowrap" onClick={handleAuthClick}>
             Sign Up/Sign In
           </button>
         </div>
@@ -70,7 +76,7 @@ const Navbar = () => {
               {/* <a className="button w-full text-left" onClick={()=>setIsOpen(false)} href="#hero">Home</a> */}
               <a className="button w-full text-left" onClick={()=>setIsOpen(false)} href="#how-it-works">How It Work</a>
               <a className="button w-full text-left" onClick={()=>setIsOpen(false)} href="#features">Features</a>
-              <button className="button signupBtn bg-amber-500 w-full text-center mt-1" onClick={()=>setIsOpen(false)}>
+              <button className="button signupBtn bg-amber-500 w-full text-center mt-1" onClick={handleAuthClick}>
                 Sign Up/Sign In
               </button>
             </div>
